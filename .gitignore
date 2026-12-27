@@ -1,0 +1,23 @@
+# ARUN RESEARCH SKILL — ignore rules
+# Originals policy: papers are cataloged (ID + SHA-256) in
+# 01_PAPER_LIBRARY/PROFESSOR_PAPER_CATALOG.md. The seed PDF already tracked
+# at the repo root stays tracked. New downloads are NOT auto-committed:
+# vet them in quarantine/, then decide deliberately (rights + size) whether
+# a copy belongs in git at all — the catalog hash is the provenance record.
+
+# Unvetted downloads & working copies
+01_PAPER_LIBRARY/quarantine/*.pdf
+01_PAPER_LIBRARY/quarantine/*.tmp
+
+# Python / computational verification scratch
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+05_COMPUTATIONAL_VERIFICATION/outputs/*.tmp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
